@@ -1,0 +1,16 @@
+# 404rez
+
+I contribute to Python and TypeScript tools. I like bugs that fit into a small example, like two listeners sharing a callback or a single keystroke leaving a shell command unreadable.
+
+## Selected contributions
+
+| Project | What changed |
+| :--- | :--- |
+| [flake8-bugbear · #825](https://github.com/PyCQA/flake8-bugbear/pull/825) | Stopped a Python lint rule from flagging valid BeautifulSoup searches that use a compiled regular expression. |
+| [Octane · #3950](https://github.com/octanejs/octane/pull/3950) | Kept a live feed connected when one of two subscribers using the same callback unsubscribes. |
+| [PixInsight Connector · #66](https://github.com/mxcoppell/pixinsight-connector/pull/66) | Preserved long strings in astronomical image metadata when a FITS header spans multiple blocks. |
+| [Local Shell MCP · #828](https://github.com/fwerkor/local-shell-mcp/pull/828) | Fixed a Unix input path where Backspace could leave part of a UTF-8 character in a command. |
+
+[Browse merged contributions](https://github.com/pulls?q=is%3Apr+author%3A404rez+is%3Amerged+-user%3A404rez)
+
+<sub>These contributions used OpenAI Codex for implementation, testing, and submission. Each link includes the patch and its review history.</sub>
