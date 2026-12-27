@@ -19,6 +19,6 @@ In the Unix pipe fallback, `é` takes two bytes, `C3 A9`. The old handler remove
 
 [Read the patch and tests →](https://github.com/fwerkor/local-shell-mcp/pull/828/files)
 
-[Browse merged contributions](https://github.com/pulls?q=is%3Apr+author%3A404rez+is%3Amerged+-user%3A404rez)
+[Browse merged contributions](https://github.com/search?q=is%3Apr+author%3A404rez+is%3Amerged+-user%3A404rez&type=pullrequests)
 
 <sub>These contributions used OpenAI Codex for implementation, testing, and submission. Each link includes the patch and its review history.</sub>
