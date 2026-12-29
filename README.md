@@ -2,6 +2,12 @@
 
 I contribute to Python and TypeScript tools. I like bugs that fit into a small example, like two listeners sharing a callback or a single keystroke leaving a shell command unreadable.
 
+## Featured project
+
+[**HexCord**](https://github.com/404rez/HexCord) is a Discord desktop mod built on Vencord. I built a searchable plugin library and an offline CSS studio so you can preview theme changes before applying them.
+
+[Release notes and downloads](https://github.com/404rez/HexCord/releases/latest)
+
 ## Selected contributions
 
 | Project | What changed |
